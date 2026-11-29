@@ -1,6 +1,6 @@
 # Lavaloon Terminal
 
-<img width="735" height="420" alt="Lavaloon Terminal" src="https://github.com/user-attachments/assets/e6c75473-627a-4ac9-8640-995a97c4bb5c" />
+<img width="735" height="420" alt="Lavaloon Terminal" src="https://i.pinimg.com/736x/bf/13/c2/bf13c29bd9a5b00b90e73c7b0c611f9e.jpg" />
 
 Beyond Traditional RAG. Combining vector similarity, entity relationships and graph traversal to retrieve connected financial insights.
 
