@@ -6,7 +6,7 @@ Beyond Traditional RAG. Combining vector similarity, entity relationships and gr
 
 ## 2. Architecture & Data Flow
 
-
+[![Architecture diagram of kabirnagdev/lavaloon-terminal](https://gitdiagram.com/kabirnagdev/lavaloon-terminal/diagram.png)](https://gitdiagram.com/kabirnagdev/lavaloon-terminal?utm_source=readme&utm_medium=picture)
 <img width="1024" height="507" alt="GraphRAG Architecture" src="https://github.com/user-attachments/assets/0ffb34b6-4748-47b3-a8c3-fda5178e5e52" />
 
 ### Retrieval & Query Flow
